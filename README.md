@@ -1,2 +1,2 @@
 # codeExame
-exame_leetcode
+The purpose of this repository is to practice LeetCode.
